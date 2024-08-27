@@ -7,5 +7,6 @@ vs code terminal command | `python -m venv venv`
 Install Scrapy in 'venv' | `pip install scrapy`
 Install Shell in 'venv' | `pip install ipython`
 Create Scrapy Project | `scrapy startproject [project_name]`
+Dive into Spider Folder | `cd .\[project_name]\[project_name]\spiders\`
 Create Spider | `scrapy genspider [spider_name] [target_url]`
 

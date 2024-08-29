@@ -14,3 +14,5 @@ Run | Code Blocks
 --|--
 Run without save | `scrapy crawl bookspider`
 Run with save | `scrapy crawl bookspider -O cleandata.json`
+
+Start MySQL : `mysql -uroot -p`

@@ -15,4 +15,15 @@ Run | Code Blocks
 Run without save | `scrapy crawl bookspider`
 Run with save | `scrapy crawl bookspider -O cleandata.json`
 
-Start MySQL : `mysql -uroot -p`
+MySQL Database | Code Blocks
+--|--
+test mysql | `mysql --version`
+access mysql root with password | `mysql -uroot -p`
+exit mysql | `exit;`
+install mysql connector in python | `pip install mysql mysql-connector-python`
+list databases | `show databases;`
+create database | `create database books;`
+change database | `use books;`
+look tables | `show tables;`
+get all data in database | `select * from books;`
+remove table | `drop table books;`
